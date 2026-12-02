@@ -18,8 +18,8 @@ PX4 v1.17.0 (`engine_schema` 1); 0.4.3 had engines for v1.17.0 only.
   motor gets no speed commands), SDF013 (the rotors cannot lift the model) and
   SDF020 (the motors do not match the control allocation rotors). The model is
   read by the tool itself; nothing new needs to be installed. On the gz models
-  and airframes of PX4 v1.17.0, v1.18.0-rc1 and main (91516d4c44) the rules
-  give no error and no warning. Reports without `--sdf` are unchanged.
+  and airframes of PX4 v1.17.0, v1.18.0-rc1, v1.18.0 and main (91516d4c44) the
+  rules give no error and no warning. Reports without `--sdf` are unchanged.
 - Prebuilt engines for PX4 v1.18.0, next to those for v1.17.0, and stored
   golden reports for all its airframe scripts. Compared with v1.17.0 no result
   of a script both releases ship changed; see docs/airframe-results.md.
